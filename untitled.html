@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>To My Little Princess Rui</title>
+<style>
+body {
+  margin:0;
+  font-family:Poppins, Arial, sans-serif;
+  background:#000;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* STARS BACKGROUND */
+.stars {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 120px 150px, #fff, transparent),
+    radial-gradient(2px 2px at 240px 80px, #fff, transparent),
+    radial-gradient(1px 1px at 360px 220px, #fff, transparent),
+    radial-gradient(2px 2px at 480px 60px, #fff, transparent);
+  z-index:-3;
+  animation: twinkle 6s infinite alternate;
+}
+@keyframes twinkle { from{opacity:.4;} to{opacity:1;} }
+
+/* FLOATING HEARTS & ROSES */
+.floating {
+  position:fixed;
+  font-size:18px;
+  opacity:0.6;
+  animation:floatUp linear infinite;
+  z-index:-1;
+}
+.rose {
+  color:#FF6F61;
+  font-size:20px;
+  opacity:0.5;
+}
+@keyframes floatUp{
+  from{transform:translateY(110vh) rotate(0deg);}
+  to{transform:translateY(-10vh) rotate(360deg);}
+}
+
+/* CONTAINER */
+.container {
+  max-width:900px;
+  margin:auto;
+  padding:25px;
+  position:relative;
+  z-index:2;
+}
+
+/* BOXES */
+.coral-box {
+  border:2px solid coral;
+  border-radius:18px;
+  padding:18px;
+  margin:18px 0;
+  background:rgba(255,127,80,0.08);
+  box-shadow:0 0 18px rgba(255,127,80,0.35);
+  opacity:0;
+  transform:translateY(20px);
+  transition: all 0.6s ease-in-out;
+}
+.coral-box.show { opacity:1; transform:translateY(0); }
+
+.coral-point {
+  border:2px solid coral;
+  border-radius:14px;
+  padding:12px;
+  margin:12px 0;
+  background:rgba(255,127,80,0.1);
+}
+
+/* TITLES */
+.section-title {
+  color:coral;
+  text-align:center;
+  margin:60px 0 25px;
+  text-shadow:0 0 10px coral;
+}
+
+/* BUTTONS */
+.unlock-btn {
+  width:100%;
+  padding:20px;
+  margin:15px 0;
+  border-radius:20px;
+  border:3px solid coral;
+  background:transparent;
+  color:coral;
+  font-size:20px;
+  cursor:pointer;
+  box-shadow:0 0 20px rgba(255,127,80,0.4);
+}
+.unlock-btn:hover {
+  background:coral;
+  color:#000;
+}
+
+.hidden { display:none; }
+
+/* MUSIC BUTTON */
+.music-btn {
+  display:block;
+  margin:20px auto;
+  border:2px solid coral;
+  background:#000;
+  color:coral;
+  padding:12px 18px;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 0 15px coral;
+  z-index:999;
+}
+
+/* IMAGE GALLERY */
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(140px,1fr));
+  gap:12px;
+}
+.gallery img {
+  width:100%;
+  border-radius:12px;
+  border:2px solid coral;
+}
+
+/* TIMER */
+.timer {
+  text-align:center;
+  font-size:18px;
+  padding:15px;
+  border:2px solid coral;
+  border-radius:18px;
+  margin:20px 0;
+  background:rgba(255,127,80,0.08);
+}
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+
+<!-- Floating Hearts & Roses -->
+<div class="floating" style="left:10%;">💗</div>
+<div class="floating rose" style="left:20%;">🌹</div>
+<div class="floating" style="left:40%;">💗</div>
+<div class="floating rose" style="left:50%;">🌹</div>
+<div class="floating" style="left:70%;">💗</div>
+<div class="floating rose" style="left:80%;">🌹</div>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="coral-box show" style="text-align:center; margin-bottom:30px;">
+<h1 style="color:coral;">To My Little Princess 👑</h1>
+<p>Welcome to a world created just for you — a place where every moment feels like magic, and every word is true.</p>
+<p>This is our mini universe, built for you to take a little visit into my heart, wrapped in starlight and whispered wishes.</p>
+<p>Before we get started, my princess…</p>
+<p>✨ Turn on the music and feel the rollercoaster of our journey together. ✨</p>
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+<audio id="bgMusic" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<!-- WHY YOU'RE MAGIC -->
+<h2 class="section-title">Why You’re Magic ✨</h2>
+<div class="coral-point show">⭐ The way you laugh—genuinely, without holding back</div>
+<div class="coral-point show">⭐ How you remember small things I've said and bring them up later</div>
+<div class="coral-point show">⭐ Your ability to make anyone feel seen and valued</div>
+<div class="coral-point show">⭐ The courage it takes you to be vulnerable</div>
+<div class="coral-point show">⭐ How you love with your whole heart, never halfway</div>
+<div class="coral-point show">⭐ The light in your eyes when you talk about things you care about</div>
+
+<!-- LITTLE THINGS -->
+<h2 class="section-title">Little Things I Like About You</h2>
+<div class="coral-point show">When you get mad at me and try to ignore me like… who do you think you are? You think that’s gonna stop me from loving you more?</div>
+<div class="coral-point show">When you try to catch a glimpse of me in class… careful love, you are asking to be ruined.</div>
+<div class="coral-point show">When you make sweet little terms like khujra and act like it’s nothing, but it drives me crazy.</div>
+<div class="coral-point show">When you defended me because I don’t cuss and they were pushing me to.</div>
+<div class="coral-point show">When you send me your VNs once in a while… yeah, that’s my favorite. Every single time.</div>
+
+<!-- IMAGE SECTION -->
+<h2 class="section-title">Our Pictures 📸</h2>
+<div class="coral-box show">
+<div class="gallery">
+  <img src="https://via.placeholder.com/300x400?text=Rui+1">
+  <img src="https://via.placeholder.com/300x400?text=Rui+2">
+  <img src="https://via.placeholder.com/300x400?text=Rui+3">
+</div>
+</div>
+
+<!-- STORIES -->
+<button class="unlock-btn" onclick="toggleSection('stories')">💖 Unlock Our Memories</button>
+<div id="stories" class="hidden">
+<div class="coral-box fade-in"><h3>Our First Day 🤍</h3> ...story content...</div>
+<div class="coral-box fade-in"><h3>Our First Date 🤍</h3> ...story content...</div>
+<div class="coral-box fade-in"><h3>Evening Walk 🤍</h3> ...story content...</div>
+<div class="coral-box fade-in"><h3>Fare Day 🤍</h3> ...story content...</div>
+</div>
+
+<!-- LOVE LETTERS -->
+<h2 class="section-title">Love Letters 💌</h2>
+<button class="unlock-btn" onclick="toggleSection('loveSmile')">⭐ On Your Smile</button>
+<div id="loveSmile" class="hidden coral-box fade-in">Your smile is the kind that rewrites my entire day...</div>
+
+<button class="unlock-btn" onclick="toggleSection('lovePresence')">⭐ On Your Presence</button>
+<div id="lovePresence" class="hidden coral-box fade-in">You don't need to do anything extraordinary...</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveHeart')">⭐ On Your Heart</button>
+<div id="loveHeart" class="hidden coral-box fade-in">You love fiercely, quietly, without fanfare...</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveStrength')">⭐ On Your Strength</button>
+<div id="loveStrength" class="hidden coral-box fade-in">You're stronger than you believe...</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveDreams')">⭐ On Your Dreams</button>
+<div id="loveDreams" class="hidden coral-box fade-in">Your dreams matter. Every single one...</div>
+
+<button class="unlock-btn" onclick="toggleSection('loveForever')">⭐ On Forever</button>
+<div id="loveForever" class="hidden coral-box fade-in">I don't know what forever looks like...</div>
+
+<!-- TIMER -->
+<h2 class="section-title">Our Time Together ⏱</h2>
+<div class="timer show">
+<span id="timer">0 days, 0 hours, 0 minutes</span>
+</div>
+
+<!-- FINAL SECRET MESSAGE -->
+<button class="unlock-btn" onclick="toggleSection('finalMsg')">🌹 Open My Heart</button>
+<div id="finalMsg" class="hidden coral-box fade-in" style="text-align:center; white-space:pre-line; line-height:1.8; font-size:18px;">
+She came like meaning into ordinary days,
+turned simple moments into quiet stays.
+With her, my heart forgot how to pretend,
+and learned that love need not defend.
+
+Her presence settles thoughts I cannot tame,
+the world feels clearer when I say her name.
+She doesn't promise heaven, grand or far,
+she makes a home of things already are.
+
+In her silence, I meet the self I tried to flee,
+the version of me I was too afraid to be.
+She doesn't fix me—she lets me see,
+I was never broken, only unfinished, only me.
+
+She teaches time to slow, not race,
+teaches longing how to rest in place.
+With her, forever isn't loud or smart,
+it's choosing again with a trembling heart.
+
+Now the year turns—old ghosts fall asleep,
+the future knocks, curious and deep.
+I don't ask it for fortune, gold, or art,
+just more mornings where I learn her heart.
+
+Let calendars burn, let numbers restart,
+I'll carry her name past every start.
+For when the world begins again tonight,
+she is my reason to step into the light.
+
+I love
